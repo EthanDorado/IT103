@@ -1,0 +1,114 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0d0d0d; 
+    color: #e0e0e0;            
+    font-family: 'Courier New', Courier, monospace; 
+    display: flex;             
+}
+
+/* --- NAVIGATION BAR --- */
+.navbar {
+    background-color: #051405;
+    border-right: 2px solid #39ff14; 
+    width: 200px;
+    height: 100vh; 
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.navbar a {
+    color: #39ff14;
+    text-decoration: underline;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #ffffff;        
+}
+
+.brand {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px #39ff14;
+    border-bottom: 1px solid #39ff14;
+    padding-bottom: 15px;
+    margin-bottom: 5px;
+}
+
+
+/* --- MAIN --- */
+.content {
+    flex: 1; 
+    padding: 40px;
+    max-width: 900px;  
+}
+
+section {
+    margin-bottom: 60px;  
+}
+
+h1, h2, h3 {
+    color: #39ff14;         
+}
+
+.card {
+    background-color: #161616;
+    border: 1px solid #39ff14;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+/* ---  IMAGES --- */
+img {
+    max-width: 100%;           
+    height: auto;             
+    border: 1px solid #39ff14;
+    display: block;
+    margin: 15px 0;
+}
+
+/* --- MOBILE & SMALL WINDOW VIEW --- */
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+
+    .navbar {
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        border-right: none;
+        border-bottom: 2px solid #39ff14;
+        padding: 15px 20px;
+    }
+
+    .brand {
+        border-bottom: none;
+        border-right: 1px solid #39ff14;
+        padding-bottom: 0;
+        padding-right: 15px;
+        margin-bottom: 0;
+        font-size: 18px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+}
+
